@@ -36674,32 +36674,3 @@ lib64/
 parts/
 sdist/
 var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# ================= ENV / SECRETS =================
-.env
-.env.local
-.env.*.local
-*.env
-backend/.env
-
-# ================= DATABASE =================
-*.db
-*.sqlite
-*.sqlite3
-backend/data/quality.db
-backend/data/*.db
-
-# ================= UPLOADS / MEDIA =================
-backend/data/uploads/*
-!backend/data/uploads/.gitkeep
-backend/sample_images/**/*.jpg
-backend/sample_images/**/*.jpeg
-backend/sample_images/**/*.png
-backend/sample_images/**/*.webp
-
-# ================= NODE / FRONTEND =================
-node_modules/
