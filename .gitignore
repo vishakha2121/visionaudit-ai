@@ -37008,30 +37008,3 @@ frontend/.env.local
 .DS_Store
 Thumbs.db
 
-# ================= LOGS / TEMP =================
-*.log
-logs/
-tmp/
-temp/
-*.tmp
-*.bak
-
-# ================= TEST / COVERAGE =================
-.pytest_cache/
-.coverage
-htmlcov/
-.tox/
-.mypy_cache/
-.ruff_cache/
-
-# ================= MISC =================
-*.zip
-*.tar.gz
-*.rar
-
-# ================= PYTHON / BACKEND =================
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
